@@ -1,0 +1,12 @@
+[package]
+name = "rust-android-test"
+version = "0.1.0"
+edition = "2021"
+description = "Minimal Rust library for Android via JNI - builds with cargo-ndk"
+
+[lib]
+crate-type = ["cdylib"]
+name = "rust_android_test"
+
+[dependencies]
+jni = "0.21.1"
