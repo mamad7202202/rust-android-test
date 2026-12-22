@@ -2,7 +2,7 @@
 name = "rust-android-test"
 version = "0.1.0"
 edition = "2021"
-description = "Minimal Rust library for Android via JNI - builds with cargo-ndk"
+description = "Rust JNI core for the Persian Android expense tracker"
 
 [lib]
 crate-type = ["cdylib"]
